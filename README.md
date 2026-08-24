@@ -1,5 +1,4 @@
 # Yuva-Internship-Week-2
-# Yuva Internship - Week 2
 
 ## Data Visualization and Storytelling
 
